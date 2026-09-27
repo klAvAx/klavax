@@ -53,7 +53,7 @@ Here are some ideas to get you started:
   <li>
     🖥 DELL PowerEdge R730
     <ul>
-      <li>💽 ProxMox 8.4.11</li>
+      <li>💽 ProxMox 9.2.20</li>
       <li>2x E5-2699v4; 512GB ECC Ram; Nvidia GeForce GTX1650s; 2x NVMe 2TB 990 Pro; 8x SATA 2TB 870 Evo (RAIDz2)</li>
       <li>☀ 24/7 on; ~150W idle</li>
     </ul>
