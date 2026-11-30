@@ -42,7 +42,7 @@ Here are some ideas to get you started:
     </ul>
   </li>
   <li>🔊 DIY D-Class Bi-Amp with Analog Devices DSP & CODEC</li>
-  <li>⌨ Redragon K580 VATA (Clicky blue switches)</li>
+  <li>⌨ Keychron Q6 Ultra 8K Wireless (Keychron Banana Tactiles)</li>
   <li>🖱 Logitech MX Master 3S (Blue Metallic paint & Clicky button modded)</li>
   <li>📷 Logitech Brio 4K</li>
   <li>💿 Pioneer DDJ-FLX10</li>
@@ -53,7 +53,7 @@ Here are some ideas to get you started:
   <li>
     🖥 DELL PowerEdge R730
     <ul>
-      <li>💽 ProxMox 9.2.20</li>
+      <li>💽 ProxMox 9.3.1</li>
       <li>2x E5-2699v4; 512GB ECC Ram; Nvidia GeForce GTX1650s; 2x NVMe 2TB 990 Pro; 8x SATA 2TB 870 Evo (RAIDz2)</li>
       <li>☀ 24/7 on; ~150W idle</li>
     </ul>
